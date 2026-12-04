@@ -4,6 +4,8 @@ set -euo pipefail
 
 readonly SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 readonly -a FOCUSED_EMBEDDER_TESTS=(
+  FPDFAnnotEmbedderTest.SignatureRegistrationCreatesFormWithoutReplacingIt
+  FPDFAnnotEmbedderTest.SignatureRegistrationPreservesExistingFieldsAndWidgets
   FPDFEditPageEmbedderTest.ReusableTextStampPreflightDoesNotAddObjects
   FPDFEditPageEmbedderTest.ReusableTextFormCanBeSharedAcrossPages
   FPDFEditPageEmbedderTest.ReusableTextFormsRetainSharedEmbeddedFontAfterClose

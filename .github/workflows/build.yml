@@ -133,7 +133,8 @@ jobs:
   native-preflight-test:
     if: ${{ github.event_name == 'repository_dispatch' || github.event_name == 'workflow_dispatch' }}
     needs: resolve-release-set
-    runs-on: ubuntu-latest
+    # Keep native dependencies on a distribution supported by the pinned installer.
+    runs-on: ubuntu-24.04
     environment: Candidate Build
     timeout-minutes: 120
     name: Native preflight test
