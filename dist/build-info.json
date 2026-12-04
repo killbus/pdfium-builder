@@ -1,0 +1,35 @@
+{
+  "accepted_at": "2026-12-04T05:47:57Z",
+  "artifact_status": "accepted",
+  "build_role": "prod",
+  "build_timestamp": "2026-12-04T05:45:06Z",
+  "builder_sha": "980ccd7c7294a69f9f29583ed86e2626334eb991",
+  "candidate_artifact": {
+    "digest": "sha256:76f1b6eadfe2d90637949eec62188ef010004ae59fa9131fb52c13b9ee177e91",
+    "id": "15813661538",
+    "name": "pdfium-wasm-candidate-47274750978-1-target-v1-f260ced319722e966478a539e840bffb9341619df4cf0853302198658525792f"
+  },
+  "cipher_profile": "age-x25519-v1",
+  "evidence_version": 1,
+  "expected_outputs": [
+    "pdfium.wasm",
+    "build-info.json"
+  ],
+  "focused_embedder_test": {
+    "filter": "FPDFAnnotEmbedderTest.SignatureRegistrationCreatesFormWithoutReplacingIt:FPDFAnnotEmbedderTest.SignatureRegistrationPreservesExistingFieldsAndWidgets:FPDFEditPageEmbedderTest.ReusableTextStampPreflightDoesNotAddObjects:FPDFEditPageEmbedderTest.ReusableTextFormCanBeSharedAcrossPages:FPDFEditPageEmbedderTest.ReusableTextFormsRetainSharedEmbeddedFontAfterClose:FPDFEditPageEmbedderTest.ReusableTextFormRejectsFontOwnedByDifferentDocument:FPDFEditPageEmbedderTest.ReusableTextFormRejectsInvalidInputs:FPDFEditPageEmbedderTest.DeviceToPageByIndexMatchesLoadedCroppedRotatedPage:FPDFViewEmbedderTest.BitmapRgbaPlacementsComposeWithoutMutatingPdfState:FPDFViewEmbedderTest.BitmapRgbaPlacementsUseLoadedPageDisplayTransform:FPDFViewEmbedderTest.BitmapRgbaPlacementsRejectInvalidInputBeforeDrawing:FPDFViewEmbedderTest.BitmapPlacementsComposeCallerOwnedSourceWithoutMutatingPdfState:FPDFViewEmbedderTest.BitmapPlacementsUseLoadedPageDisplayTransformAndDestinationByteOrder:FPDFViewEmbedderTest.BitmapPlacementsRejectInvalidInputBeforeDrawing:FPDFEditPageEmbedderTest.ReusableFormByIndexAppendsWithoutPageHandlesAndPersists:FPDFEditPageEmbedderTest.ReusableFormByIndexIsolatesAppendFromOriginalClippingState:FPDFEditPageEmbedderTest.ReusableFormByIndexRejectsInvalidInputs:FPDFEditPageEmbedderTest.ReusableFormByIndexClonesInitiallySharedResources:FPDFEditPageEmbedderTest.ReusableImageByIndexAppendsWithoutPageHandleAndPersists:FPDFEditPageEmbedderTest.ReusableFormByIndexRejectsMalformedContentsWithoutResourceMutation:FPDFEditPageEmbedderTest.ReusableFormByIndexPreservesSupportedContentsShapes:FPDFEditPageEmbedderTest.ReusableFormByIndexClonesInheritedAncestorResources:FPDFEditPageEmbedderTest.ReusableFormByIndexRejectsCyclicParentDespiteDirectResources:FPDFEditPageEmbedderTest.ReusableFormByIndexRejectsParentTypeMutationDespiteDirectResources:FPDFEditPageEmbedderTest.ReusableFormByIndexClonesIndirectXObjectSubdictionaryAndAvoidsCollision:FPDFEditPageEmbedderTest.ReusableImageByIndexClonesIndirectExtGStateSubdictionaryAndAvoidsCollision:FPDFEditPageEmbedderTest.ReusableFormByIndexRejectsPageTreeMutation:FPDFEditPageEmbedderTest.ReusableFormByIndexRejectsDuplicatePageDictionaryIdentity:FPDFEditPageEmbedderTest.ReusableFormByIndexRejectsSameCountPageReplacement:FPDFPPOEmbedderTest.SequentialCompactImportsPreserveMetadataAfterFullMove",
+    "status": "passed"
+  },
+  "key_id": "candidate-2026-07",
+  "payload_digest": "sha256:efbe0e43ca77b07a112815ff32a6cb52fb27768bfa077ca0317d8fa9efe5b8d8",
+  "pdfium_source_sha": "d9e280251576078e929319b1d5bd131d719f7a1f",
+  "release_id": "release-v1-f5a9c7173da06600b7f19669e883675eabc147404900b3cc30f94360b100b5fa",
+  "repository": "killbus/pdfium-builder",
+  "source_contract_version": 1,
+  "source_revision": "0d370d2e6c9f1a3e892a5d3a32cbebe88e6b636a",
+  "target_id": "target-v1-f260ced319722e966478a539e840bffb9341619df4cf0853302198658525792f",
+  "transport_digest": "sha256:57dca9d464acdaad22daccf3139ece16ec3342b671789a2093a0d1af8d6d0ad6",
+  "transport_profile": "envelope-v1",
+  "workflow_run_attempt": "1",
+  "workflow_run_id": "47274750978",
+  "workflow_run_number": "97"
+}
